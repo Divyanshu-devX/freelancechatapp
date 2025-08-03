@@ -1,0 +1,41 @@
+freelance-chat
+├── src
+│   ├── assets
+│   │   └── styles
+│   │       └── main.css
+│   ├── components
+│   │   ├── chat
+│   │   │   ├── ChatBox.tsx
+│   │   │   └── MessageList.tsx
+│   │   ├── layout
+│   │   │   ├── Header.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   └── Sidebar.tsx
+│   │   └── shared
+│   │       ├── Button.tsx
+│   │       └── Input.tsx
+│   ├── pages
+│   │   ├── Chat.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── Payment.tsx
+│   │   ├── Profile.tsx
+│   │   └── Ratings.tsx
+│   ├── services
+│   │   ├── api.ts
+│   │   └── web3.ts
+│   ├── store
+│   │   └── index.ts
+│   ├── types
+│   │   └── index.ts
+│   ├── utils
+│   │   └── index.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── index.html
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
